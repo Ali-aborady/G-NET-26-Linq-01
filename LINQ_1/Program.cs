@@ -108,6 +108,17 @@ internal class Program
 
         #endregion
 
+        #region Question 9
 
+        //var beveragesSortedByStock = ProductList
+        //    .Where(p => p.Category == "Beverages")
+        //    .OrderByDescending(p => p.UnitsInStock);
+
+        //foreach (var product in beveragesSortedByStock)
+        //{
+        //    Console.WriteLine($"Name: {product.ProductName}, Stock: {product.UnitsInStock}");
+        //}
+
+        #endregion
     }
 }
