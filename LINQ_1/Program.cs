@@ -95,5 +95,19 @@ internal class Program
 
         #endregion
 
+        #region Question 8
+
+        //var sortedProducts = ProductList
+        //    .OrderBy(p => p.Category)
+        //    .ThenByDescending(p => p.UnitPrice);
+
+        //foreach (var product in sortedProducts)
+        //{
+        //    Console.WriteLine($"Category: {product.Category}, Name: {product.ProductName}, Price: {product.UnitPrice}");
+        //}
+
+        #endregion
+
+
     }
 }
