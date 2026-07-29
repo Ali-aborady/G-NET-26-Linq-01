@@ -4,10 +4,11 @@ using System.Xml.Linq;
 using static LINQ.DataSources.Source;
 
 namespace LINQ_1.Model;
-    internal class Program
+
+internal class Program
+{
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
 
         #region Question 1
         //var seafoodProducts = ProductList
@@ -18,8 +19,18 @@ namespace LINQ_1.Model;
         //    Console.WriteLine($"Name: {product.ProductName}, Price: {product.UnitPrice}");
         //}
 
-        #endregion 
+        #endregion
 
+        #region Question 2
+        //var productNames = ProductList
+        //    .Select(p => p.ProductName);
+
+        //foreach (var name in productNames)
+        //{
+        //    Console.WriteLine(name);
+        //}
+
+        #endregion
 
 
     }
