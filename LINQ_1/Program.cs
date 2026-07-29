@@ -32,6 +32,17 @@ internal class Program
 
         #endregion
 
+        #region Question 3
+        //var sortedByPrice = ProductList
+        //    .OrderBy(p => p.UnitPrice);
+
+        //foreach (var product in sortedByPrice)
+        //{
+        //    Console.WriteLine($"Name: {product.ProductName}, Price: {product.UnitPrice}");
+        //}
+
+        #endregion
+
 
     }
 }
