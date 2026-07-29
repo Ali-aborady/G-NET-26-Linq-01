@@ -80,5 +80,20 @@ internal class Program
 
         #endregion
 
+        #region Question 7
+        //var productsWithPosition = ProductList
+        //    .Select((p, index) => new
+        //{
+        //Position = index + 1,
+        //Name = p.ProductName
+        //});
+
+        //foreach (var item in productsWithPosition)
+        //{
+        //    Console.WriteLine($"{item.Position}. {item.Name}");
+        //}
+
+        #endregion
+
     }
 }
