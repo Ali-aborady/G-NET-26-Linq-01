@@ -64,5 +64,21 @@ internal class Program
         //}
         #endregion
 
+        #region Question 6
+        //var productInfo = ProductList
+        //    .Select(p => new
+        //{
+        //Name = p.ProductName,
+        //Price = p.UnitPrice,
+        //StockStatus = p.UnitsInStock > 0 ? "Available" : "Out of Stock"
+        //});
+
+        //foreach (var item in productInfo)
+        //{
+        //    Console.WriteLine($"Name: {item.Name}, Price: {item.Price}, Status: {item.StockStatus}");
+        //}
+
+        #endregion
+
     }
 }
