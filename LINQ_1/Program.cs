@@ -120,5 +120,25 @@ internal class Program
         //}
 
         #endregion
+
+        #region Question 10
+
+        //var ordersFrom1997 =
+        //from c in CustomerList
+        //from o in c.Orders
+        //where o.OrderDate.Year >= 1997
+        //select new
+        //{
+        //    c.CustomerID,
+        //    o.OrderDate
+        //}
+        //;
+
+        //foreach (var order in ordersFrom1997)
+        //{
+        //    Console.WriteLine($"CustomerID: {order.CustomerID}, OrderDate: {order.OrderDate:d}");
+        //}
+
+        #endregion
     }
 }
