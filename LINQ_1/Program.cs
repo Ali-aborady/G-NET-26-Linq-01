@@ -54,5 +54,15 @@ internal class Program
 
         #endregion
 
+        #region Question 5
+        //var condimentsInStock = ProductList
+        //    .Where(p => p.UnitsInStock > 0 && p.Category == "Condiments");
+
+        //foreach (var product in condimentsInStock)
+        //{
+        //    Console.WriteLine($"Name: {product.ProductName}, Stock: {product.UnitsInStock}");
+        //}
+        #endregion
+
     }
 }
