@@ -140,5 +140,21 @@ internal class Program
         //}
 
         #endregion
+
+        #region Question 11
+
+        //var result = ProductList
+        //    .Select((p, index) => new
+        //{
+        //Position = index + 1,
+        //ProductName = p.ProductName
+        //});
+
+        //foreach (var item in result)
+        //{
+        //    Console.WriteLine($"{item.Position}. {item.ProductName}");
+        //}
+
+        #endregion
     }
 }
