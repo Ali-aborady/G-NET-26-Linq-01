@@ -43,6 +43,16 @@ internal class Program
 
         #endregion
 
+        #region Question 4
+        //var productsBetween10And30 = ProductList
+        //    .Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
+
+        //foreach (var product in productsBetween10And30)
+        //{
+        //    Console.WriteLine($"Name: {product.ProductName}, Price: {product.UnitPrice}");
+        //}
+
+        #endregion
 
     }
 }
