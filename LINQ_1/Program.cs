@@ -156,5 +156,20 @@ internal class Program
         //}
 
         #endregion
+
+        #region Question 12
+
+        //string[] Arr = { "aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry" };
+
+        //var sortedWords = Arr
+        //    .OrderBy(word => word.Length)
+        //    .ThenBy(word => word, StringComparer.OrdinalIgnoreCase);
+
+        //foreach (var word in sortedWords)
+        //{
+        //    Console.WriteLine(word);
+        //}
+
+        #endregion
     }
 }
